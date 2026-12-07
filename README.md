@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Requests
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-requests?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-requests/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-requests?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA verifiable consumer requests for [Laravel for Rust](https://laravel.com/rust): open a request, acknowledge it within 10 business days (CCPA Regulations §7021), verify the requester, fulfil the right to know (a JSON export written to a disk, Cal. Civ. Code §§1798.110 and 1798.115) and the right to delete (the privacy engine's anonymization, §1798.105) on their own, answer corrections (§1798.106) by hand, track the 45-day deadline and its one 45-day extension (§1798.130(a)(2)(A)) and list overdue requests. Exports and deletion run on [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) over the models declared on [laravel-rust-ccpa](https://github.com/jeffersongoncalves/laravel-rust-ccpa). Opting out needs no verification: see [laravel-rust-ccpa-opt-out](https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out).
 
 Rust port of [jeffersongoncalves/laravel-ccpa-requests](https://github.com/jeffersongoncalves/laravel-ccpa-requests).
