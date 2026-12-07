@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-ccpa-requests"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "CCPA/CPRA verifiable consumer requests for Laravel for Rust: right to know exports, deletion, correction, 10-business-day acknowledgement, 45-day deadline with one extension, overdue checks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests"
+keywords = ["laravel", "ccpa", "cpra", "privacy", "consumer-requests"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust-ccpa = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
