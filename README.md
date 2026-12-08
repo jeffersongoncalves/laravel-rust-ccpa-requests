@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-ccpa-requests](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-ccpa = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
-laravel-rust-ccpa-requests = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests" }
+laravel-rust-ccpa = "0.1"
+laravel-rust-ccpa-requests = "0.1"
 ```
 
 ```rust
