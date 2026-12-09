@@ -1434,6 +1434,39 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-ccpa"
+version = "0.1.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-ccpa#dd45457c0135923530a9daf5e665ee8ba1338c15"
+dependencies = [
+ "jeffersongoncalves-laravel-rust-privacy",
+ "laravel-rust",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-ccpa-requests"
+version = "0.1.0"
+dependencies = [
+ "jeffersongoncalves-laravel-rust-ccpa",
+ "jeffersongoncalves-laravel-rust-privacy",
+ "laravel-rust",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-privacy"
+version = "0.2.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#517d40068ea6e6d68c8809429f3c93069c432b3c"
+dependencies = [
+ "hex",
+ "hmac",
+ "laravel-rust",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1688,26 +1721,6 @@ dependencies = [
  "thiserror",
  "tokio",
  "tracing",
-]
-
-[[package]]
-name = "laravel-rust-ccpa"
-version = "0.1.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-ccpa#f88340395307b68161ff090a90eb60f182f2b6e6"
-dependencies = [
- "laravel-rust",
- "laravel-rust-privacy",
-]
-
-[[package]]
-name = "laravel-rust-ccpa-requests"
-version = "0.1.0"
-dependencies = [
- "laravel-rust",
- "laravel-rust-ccpa",
- "laravel-rust-privacy",
- "serde_json",
- "tokio",
 ]
 
 [[package]]
@@ -2033,19 +2046,6 @@ dependencies = [
  "tokio",
  "tracing",
  "url",
-]
-
-[[package]]
-name = "laravel-rust-privacy"
-version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#2234e08e519a4bd9921cf5f4cf6442313e958027"
-dependencies = [
- "hex",
- "hmac",
- "laravel-rust",
- "serde",
- "serde_json",
- "sha2",
 ]
 
 [[package]]
