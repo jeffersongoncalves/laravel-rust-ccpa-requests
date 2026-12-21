@@ -12,11 +12,11 @@ keywords = ["laravel", "ccpa", "cpra", "privacy", "consumer-requests"]
 name = "laravel_rust_ccpa_requests"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database"] }
 jeffersongoncalves-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
 serde_json = "1"
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 jeffersongoncalves-laravel-rust-ccpa = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
